@@ -1,10 +1,68 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>SyllabusSync AI</title>
+  <title>SyllabusSync AI</title>
+  <style>
+    body {
+      background: #0f172a;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h1 {
+      color: #a855f7;
+      font-size: 3rem;
+    }
+
+    .card {
+      background: #1e293b;
+      max-width: 600px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    select, input, button {
+      width: 90%;
+      padding: 10px;
+      margin: 10px;
+      border-radius: 10px;
+      border: none;
+    }
+
+    button {
+      background: #a855f7;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #9333ea;
+    }
+  </style>
 </head>
+
 <body>
-    <h1>Welcome to SyllabusSync AI</h1>
-    <p>Built by Shaikha.</p>
+
+  <h1>SyllabusSync AI</h1>
+
+  <div class="card">
+    <h2>Find resources for your exact syllabus</h2>
+
+    <select>
+      <option>Cambridge</option>
+      <option>Edexcel</option>
+      <option>AQA</option>
+      <option>IB</option>
+      <option>AP</option>
+    </select>
+
+    <input type="text" placeholder="Enter syllabus code (e.g. 0478)">
+
+    <button>Find Resources</button>
+  </div>
+
 </body>
 </html>
